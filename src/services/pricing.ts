@@ -64,7 +64,7 @@ export function computeTotal(lines: CartLine[], rules: PricingRules): Totals {
     subtotalCents += price;
   }
 
-  let discountCents = 0;
+  var discountCents = 0;
   if (rules.member) {
     discountCents += Math.round(subtotalCents * MEMBER_DISCOUNT_RATE);
   }

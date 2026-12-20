@@ -26,8 +26,9 @@ jobs:
       - run: npm run typecheck
       - run: npm run test:coverage
 
+      # The scan step is never skipped: if SONAR_TOKEN is missing the gate stays
+      # unverified, and the gatekeeper's Verifier refuses to open a PR.
       - name: SonarQube Cloud scan
-        if: ${{ env.SONAR_TOKEN != '' }}
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         uses: SonarSource/sonarqube-scan-action@v5

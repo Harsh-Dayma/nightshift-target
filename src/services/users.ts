@@ -33,11 +33,16 @@ export function getUser(id: string): User | undefined {
   return users.get(id);
 }
 
-export function updateUser(id: string, patch: { name?: string; email?: string }): User {
+function requireUser(id: string): User {
   const user = getUser(id);
   if (user === undefined) {
     throw new Error("user not found");
   }
+  return user;
+}
+
+export function updateUser(id: string, patch: { name?: string; email?: string }): User {
+  const user = requireUser(id);
   if (patch.name !== undefined) {
     if (!isNonEmptyString(patch.name)) {
       throw new Error("name is required");
@@ -55,10 +60,7 @@ export function updateUser(id: string, patch: { name?: string; email?: string })
 }
 
 export function addCredit(id: string, cents: number): User {
-  const user = getUser(id);
-  if (user === undefined) {
-    throw new Error("user not found");
-  }
+  const user = requireUser(id);
   const previous = user.creditCents;
   user.creditCents = user.creditCents + cents;
   return user;

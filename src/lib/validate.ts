@@ -13,7 +13,7 @@ export function isEmail(value: string): boolean {
   if (value.trim() !== value) {
     return false;
   }
-  if (value.length === 0) {
+  if (value.length == 0) {
     return false;
   }
   if (!value.includes("@")) {
