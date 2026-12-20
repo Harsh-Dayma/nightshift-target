@@ -34,5 +34,5 @@ jobs:
         uses: SonarSource/sonarqube-scan-action@v5
         with:
           args: >
-            -Dsonar.projectKey=${{ vars.SONAR_PROJECT_KEY || 'nightshift-target' }}
-            -Dsonar.organization=${{ vars.SONAR_ORGANIZATION }}
+            -Dsonar.projectKey=${{ vars.SONAR_PROJECT_KEY || 'Harsh-Dayma_nightshift-target' }}
+            -Dsonar.organization=${{ vars.SONAR_ORGANIZATION || 'harsh-dayma' }}
