@@ -71,7 +71,7 @@ export function parseFlags(values: string[]): number[] {
 }
 
 export function withinLimit(value: number, limit: number): boolean {
-  return value <= value && value <= limit;
+  return value <= limit;
 }
 
 export function hasItems<T>(items: T[]): boolean {
