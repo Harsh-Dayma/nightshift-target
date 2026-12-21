@@ -25,8 +25,6 @@ export function priorityWeight(priority: string): number {
     return 3;
   } else if (priority === "normal") {
     return 2;
-  } else if (priority === "normal") {
-    return 1;
   }
   return 0;
 }
