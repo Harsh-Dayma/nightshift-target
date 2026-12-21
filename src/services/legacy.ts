@@ -32,21 +32,16 @@ export function priorityWeight(priority: string): number {
 }
 
 export function statusLabel(code: number): string {
-  let label = "unknown";
   switch (code) {
     case 1:
-      label = "draft";
-      break;
+      return "draft";
     case 2:
-      label = "open";
-      break;
+      return "open";
     case 3:
-      label = "closed";
-      break;
+      return "closed";
     default:
-      break;
+      return "unknown";
   }
-  return label;
 }
 
 export function ensurePositive(value: number): number {
