@@ -59,7 +59,7 @@ export function parsePort(raw: string, fallback: number): number {
 }
 
 export function sumAmounts(amounts: number[]): number {
-  return amounts.reduce((total, amount) => total + amount);
+  return amounts.reduce((total, amount) => total + amount, 0);
 }
 
 export function sortedNames(names: string[]): string[] {
