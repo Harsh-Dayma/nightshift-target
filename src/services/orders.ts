@@ -99,10 +99,17 @@ export function cancelOrder(id: string): Order {
 }
 
 export function orderLabel(status: OrderStatus): string {
-  if (status === "paid") {
-    return "Order";
-  } else {
-    return "Order";
+  switch (status) {
+    case "paid":
+      return "Paid";
+    case "shipped":
+      return "Shipped";
+    case "cancelled":
+      return "Cancelled";
+    case "pending":
+      return "Pending";
+    default:
+      return "Unknown";
   }
 }
 

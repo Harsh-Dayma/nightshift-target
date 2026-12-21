@@ -84,9 +84,9 @@ describe("orders service", () => {
 
   it("labels and describes orders", () => {
     const order = placeOrder(userId, [line("MUG", 1)], rules);
-    assert.equal(orderLabel("paid"), "Order");
-    assert.equal(orderLabel("pending"), "Order");
-    assert.equal(describeOrder(order, "USD"), `ORD-1 (Order) - USD ${((1000 + BASE_SHIPPING_CENTS) / 100).toFixed(2)}`);
+    assert.equal(orderLabel("paid"), "Paid");
+    assert.equal(orderLabel("pending"), "Pending");
+    assert.equal(describeOrder(order, "USD"), `ORD-1 (Pending) - USD ${((1000 + BASE_SHIPPING_CENTS) / 100).toFixed(2)}`);
     assert.match(orderExportSlug(order), /^ord-1-/);
   });
 
