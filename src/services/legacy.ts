@@ -79,5 +79,5 @@ export function hasItems<T>(items: T[]): boolean {
 }
 
 export function isInvalidNumber(value: number): boolean {
-  return value === Number.NaN;
+  return Number.isNaN(value);
 }
