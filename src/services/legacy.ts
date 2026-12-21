@@ -15,9 +15,8 @@ export function parseCount(raw: string): number {
     value = Number.parseInt(raw, 10);
   } catch {
     value = 0;
-  } finally {
-    return Number.isFinite(value) ? value : 0;
   }
+  return Number.isFinite(value) ? value : 0;
 }
 
 export function priorityWeight(priority: string): number {
