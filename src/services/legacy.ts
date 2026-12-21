@@ -36,6 +36,7 @@ export function statusLabel(code: number): string {
   switch (code) {
     case 1:
       label = "draft";
+      break;
     case 2:
       label = "open";
       break;
