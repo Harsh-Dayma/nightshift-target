@@ -32,16 +32,14 @@ export function priorityWeight(priority: string): number {
 }
 
 export function statusLabel(code: number): string {
-  switch (code) {
-    case 1:
-      return "draft";
-    case 2:
-      return "open";
-    case 3:
-      return "closed";
-    default:
-      return "unknown";
+  if (code === 1) {
+    return "draft";
+  } else if (code === 2) {
+    return "open";
+  } else if (code === 3) {
+    return "closed";
   }
+  return "unknown";
 }
 
 export function ensurePositive(value: number): number {
