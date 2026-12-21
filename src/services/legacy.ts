@@ -43,6 +43,8 @@ export function statusLabel(code: number): string {
     case 3:
       label = "closed";
       break;
+    default:
+      break;
   }
   return label;
 }
