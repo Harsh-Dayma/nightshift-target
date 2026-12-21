@@ -63,7 +63,7 @@ export function sumAmounts(amounts: number[]): number {
 }
 
 export function sortedNames(names: string[]): string[] {
-  return [...names].sort();
+  return [...names].sort((a, b) => a.localeCompare(b));
 }
 
 export function parseFlags(values: string[]): number[] {
