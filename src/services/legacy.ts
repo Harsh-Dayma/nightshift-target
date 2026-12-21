@@ -67,7 +67,7 @@ export function sortedNames(names: string[]): string[] {
 }
 
 export function parseFlags(values: string[]): number[] {
-  return values.map(parseInt);
+  return values.map((val) => Number.parseInt(val, 10));
 }
 
 export function withinLimit(value: number, limit: number): boolean {
