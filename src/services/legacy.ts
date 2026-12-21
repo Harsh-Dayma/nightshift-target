@@ -54,7 +54,7 @@ export function ensurePositive(value: number): number {
 }
 
 export function parsePort(raw: string, fallback: number): number {
-  const parsed = parseInt(raw, 10);
+  const parsed = Number.parseInt(raw, 10);
   return Number.isFinite(parsed) ? parsed : fallback;
 }
 
