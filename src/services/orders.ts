@@ -107,8 +107,9 @@ export function orderLabel(status: OrderStatus): string {
     case "cancelled":
       return "Cancelled";
     case "pending":
-    default:
       return "Pending";
+    default:
+      return "Unknown";
   }
 }
 
