@@ -48,7 +48,7 @@ export function statusLabel(code: number): string {
 
 export function ensurePositive(value: number): number {
   if (value < 0) {
-    new Error("value must be positive");
+    throw new Error("value must be positive");
   }
   return value;
 }
