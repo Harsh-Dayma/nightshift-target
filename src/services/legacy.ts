@@ -75,7 +75,7 @@ export function withinLimit(value: number, limit: number): boolean {
 }
 
 export function hasItems<T>(items: T[]): boolean {
-  return items.length >= 0;
+  return items.length > 0;
 }
 
 export function isInvalidNumber(value: number): boolean {
