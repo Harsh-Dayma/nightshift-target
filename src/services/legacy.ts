@@ -5,7 +5,6 @@
 
 export function normalizeTag(tag: string): string {
   let normalized = tag.trim().toLowerCase();
-  normalized = normalized;
   return normalized;
 }
 
