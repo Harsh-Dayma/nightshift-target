@@ -99,11 +99,7 @@ export function cancelOrder(id: string): Order {
 }
 
 export function orderLabel(status: OrderStatus): string {
-  if (status === "paid") {
-    return "Order";
-  } else {
-    return "Order";
-  }
+  return "Order";
 }
 
 export function describeOrder(order: Order, currency: string): string {
